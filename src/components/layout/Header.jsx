@@ -64,8 +64,8 @@ export default function Header({
             aria-label="Onishakara home"
           >
             <img
-              className="store-header__logo"
-              src="https://lh3.googleusercontent.com/aida/AEtjO1Udzpxo4NQe4E0FByJbM5_sgXJiRdIWgGW4G9Ux1AB_cxqhCGUCtvoN5kHgM7NdJePNgz9FceLAh8jGtj0AO_PA7tlX2HzfVluPoezgywZL64zjgYKAH5cFYtEnkEKQeopy7qWhlq-U47YB7ziYVroEOhxEWqU0HFG23LIKspbelDEglNMI6clb9wUkb40YcIYjdcj64JbMUx67OD5_ZH9Cmm0NaDUH7jjgXbJ-vmGEg9oP2tssxuoOtA"
+              className="store-header__logo"Yjdcj64JbMUx67OD5_ZH9Cmm0NaDUH7jjgXbJ-vmGEg9oP2tssxuoOtA
+              src="img/favicon.png"
               alt="ONISHAKARA"
             />
             <span>ONISHAKARA</span>

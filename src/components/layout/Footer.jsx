@@ -71,10 +71,11 @@ export default function Footer({
           <p className="site-footer__tagline">
             Personal style. Distinctive presence.
           </p>
+          <p>57, Lekky County Road 1 by Megamound Estate, Ikota Lekki, Lagos, Nigeria</p>
 
           <p className="site-footer__brand-copy">
             A considered destination for distinctive fashion and personal
-            expression.
+            expression. 
           </p>
 
           {(instagramUrl || facebookUrl) && (
